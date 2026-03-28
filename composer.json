@@ -1,0 +1,13 @@
+{
+    "name": "land/verification-system",
+    "description": "Pre-Purchase Land Verification System",
+    "authors": [
+        {
+            "name": "NateuFarhel",
+            "email": "nateufarhel0@gmail.com"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}

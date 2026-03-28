@@ -1,0 +1,1 @@
+console.log('Land Verification System starter script loaded.');
